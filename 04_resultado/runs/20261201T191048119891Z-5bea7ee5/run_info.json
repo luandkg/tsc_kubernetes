@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-01T19:10:48.120490+00:00",
+  "status": "completed",
+  "profile": "low",
+  "scheduler": "keda",
+  "policy": null,
+  "metric": null,
+  "requests": 1,
+  "sequence_length_bases_each": 1200,
+  "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+  "cluster": "kind-tsc-local",
+  "consumer_timeout_seconds": 7200,
+  "kse_results": null,
+  "finished_at": "2026-12-01T19:11:12.747471+00:00"
+}

@@ -1,0 +1,36 @@
+diff --git a/GreedyLB.py b/GreedyLB.py
+index 35ea8e3..6245c9c 100755
+--- a/GreedyLB.py
++++ b/GreedyLB.py
+@@ -52,11 +52,11 @@ def scheduling_workflow():
+ scheduling_workflow()
+ # creating a timer for workflow trigger
+ scheduler = BackgroundScheduler()
+-scheduler.add_job(scheduling_workflow, 'interval', seconds=INTERVAL)
++scheduler.add_job(scheduling_workflow, 'interval', seconds=INTERVAL, misfire_grace_time=30, coalesce=True)
+ scheduler.start()
+ 
+ # keeping script running
+-while COUNTER < 600:
++while True:
+   try:
+     time.sleep(0.1)
+   except KeyboardInterrupt:
+diff --git a/RefineLB.py b/RefineLB.py
+index 0a4469e..79420e9 100755
+--- a/RefineLB.py
++++ b/RefineLB.py
+@@ -93,11 +93,11 @@ def scheduling_workflow():
+ scheduling_workflow()
+ # creating a timer for workflow trigger
+ scheduler = BackgroundScheduler()
+-scheduler.add_job(scheduling_workflow, 'interval', seconds=INTERVAL)
++scheduler.add_job(scheduling_workflow, 'interval', seconds=INTERVAL, misfire_grace_time=30, coalesce=True)
+ scheduler.start()
+ 
+ # keeping script running
+-while COUNTER < 600:
++while True:
+   try:
+     time.sleep(0.1)
+   except KeyboardInterrupt:

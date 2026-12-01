@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-01T19:11:26.456233+00:00",
+  "status": "completed",
+  "profile": "low",
+  "scheduler": "kse",
+  "policy": "GreedyLB",
+  "metric": "cpu",
+  "requests": 1,
+  "sequence_length_bases_each": 1200,
+  "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+  "cluster": "kind-tsc-local",
+  "consumer_timeout_seconds": 7200,
+  "kse_results": "/home/wsl/mestrado/tsc/kubernetes/results/kse/20261201T191140499695Z",
+  "finished_at": "2026-12-01T19:11:52.122903+00:00"
+}

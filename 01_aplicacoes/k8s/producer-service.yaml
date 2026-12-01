@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: masa-producer
+  namespace: tsc-masa
+spec:
+  selector:
+    app: masa-producer
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
+  type: NodePort

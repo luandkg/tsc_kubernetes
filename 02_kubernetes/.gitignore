@@ -1,0 +1,8 @@
+/bin/
+/data/
+/runtime/
+/upstream/
+/kubeconfig
+/results/
+/.env
+__pycache__/

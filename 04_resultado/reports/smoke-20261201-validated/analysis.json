@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-01T19:25:46.675234+00:00",
+  "workload": {
+    "cluster": "kind-tsc-local",
+    "profile": "low",
+    "requests": 1,
+    "sequence_length_bases_each": 1200,
+    "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+    "consumer_timeout_seconds": 7200
+  },
+  "consumer_settings": {
+    "WORKER_COUNT": "10",
+    "OMP_NUM_THREADS": "1",
+    "POLL_INTERVAL_SECONDS": "1.5"
+  },
+  "input_runs": [
+    "/home/wsl/mestrado/tsc/04_resultado/runs/20261201T191126455893Z-fc87dbdb",
+    "/home/wsl/mestrado/tsc/04_resultado/runs/20261201T192314413437Z-98fe5412"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Percent differences are (KEDA - KSE) / KSE * 100; zero baselines are left blank."
+}

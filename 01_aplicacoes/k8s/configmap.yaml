@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: masa-config
+  namespace: tsc-masa
+data:
+  DB_PATH: /data/masa_jobs.db
+  SEQUENCE_ROOT: /data/sequences
+  WORK_ROOT: /data/work.tmp
+  RESULTS_ROOT: /data/results
+  WORKER_COUNT: "10"
+  POLL_INTERVAL_SECONDS: "1.5"
+  MASA_TIMEOUT_SECONDS: "7200"
+  DEFAULT_EXPERIMENT: exp1-kse

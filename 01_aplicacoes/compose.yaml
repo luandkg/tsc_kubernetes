@@ -1,0 +1,71 @@
+services:
+  masa-producer:
+    build:
+      context: ./masa-producer
+      dockerfile: Dockerfile
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.org/simple}
+      secrets:
+        - pip_ca
+    env_file:
+      - .env
+    environment:
+      DB_PATH: /data/masa_jobs.db
+      SEQUENCE_ROOT: /data/sequences
+      DEFAULT_EXPERIMENT: ${DEFAULT_EXPERIMENT:-exp1-kse}
+      MAX_SEQUENCE_LENGTH: ${MAX_SEQUENCE_LENGTH:-1200000}
+    ports:
+      - "${PRODUCER_PORT:-8080}:8080"
+    volumes:
+      - masa-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2)"
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+
+  masa-consumer:
+    build:
+      context: .
+      dockerfile: masa-consumer/Dockerfile
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.org/simple}
+      secrets:
+        - pip_ca
+    env_file:
+      - .env
+    environment:
+      DB_PATH: /data/masa_jobs.db
+      SEQUENCE_ROOT: /data/sequences
+      WORK_ROOT: /data/work.tmp
+      RESULTS_ROOT: /data/results
+      MASA_BINARY: /opt/src/masa-openmp/masa-openmp
+    ports:
+      - "${CONSUMER_PORT:-8081}:8081"
+    volumes:
+      - masa-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python3
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8081/health', timeout=2)"
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  masa-data:
+    name: ${DATA_VOLUME_NAME:-masa-local-data}
+
+secrets:
+  pip_ca:
+    file: ${PIP_CA_FILE:-/etc/ssl/certs/ca-certificates.crt}

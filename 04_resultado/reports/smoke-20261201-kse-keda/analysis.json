@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-01T19:22:40.044532+00:00",
+  "workload": {
+    "profile": "low",
+    "requests": 1,
+    "sequence_length_bases_each": 1200,
+    "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+    "consumer_timeout_seconds": 7200
+  },
+  "input_runs": [
+    "/home/wsl/mestrado/tsc/04_resultado/runs/20261201T191126455893Z-fc87dbdb",
+    "/home/wsl/mestrado/tsc/04_resultado/runs/20261201T191048119891Z-5bea7ee5"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Percent differences are (KEDA - KSE) / KSE * 100; zero baselines are left blank."
+}

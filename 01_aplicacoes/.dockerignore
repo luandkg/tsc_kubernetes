@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.git
+**/__pycache__/
+**/*.py[cod]
+**/*.db
+**/*.db-*
+**/work.tmp/
+**/sequences/
+**/results/

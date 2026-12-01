@@ -1,0 +1,3 @@
+run,scheduler,policy,metric,requests,completed,failed,failure_percent,throughput_completed_per_second,avg_latency_seconds,p50_latency_seconds,p95_latency_seconds,avg_queue_seconds,avg_execution_seconds,batch_wall_seconds,cluster_samples,consumer_usage_samples,consumer_usage_incomplete_samples,avg_ready_replicas,avg_consumer_cpu_millicores,avg_consumer_memory_mib
+20261201T191126455893Z-fc87dbdb,kse,GreedyLB,cpu,1,1,0,0.0,0.1492663609705814,0.07165694236755371,0.07165694236755371,0.07165694236755371,0.021728992462158203,0.04992794990539551,6.699433104000491,1,0,0,2,,
+20261201T192314413437Z-98fe5412,keda,,,1,1,0,0.0,0.14608881860892228,1.086522102355957,1.086522102355957,1.086522102355957,1.0620460510253906,0.024476051330566406,6.845150844001182,2,1,0,1,88.0,32.0

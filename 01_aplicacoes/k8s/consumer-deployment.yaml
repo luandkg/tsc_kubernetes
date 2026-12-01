@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: masa-consumer
+  namespace: tsc-masa
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: masa-consumer
+  template:
+    metadata:
+      labels:
+        app: masa-consumer
+    spec:
+      containers:
+        - name: masa-consumer
+          image: ghcr.io/your-user/masa-consumer:latest
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: "1"
+          ports:
+            - containerPort: 8081
+          envFrom:
+            - configMapRef:
+                name: masa-config
+          volumeMounts:
+            - name: shared-data
+              mountPath: /data
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8081
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8081
+            initialDelaySeconds: 20
+            periodSeconds: 15
+      volumes:
+        - name: shared-data
+          persistentVolumeClaim:
+            claimName: masa-shared-data

@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+data/
+work.tmp/
+sequences/
+results/
+masa_jobs.db*
