@@ -1,5 +1,182 @@
 # Experiments
 
+## Guia rápido em português
+
+Execute todos os comandos a partir da raiz do repositório
+`/home/luandkg/dev/tsc_kubernetes`.
+
+### 1. Preparar o ambiente
+
+O ambiente usa Docker, um cluster Kubernetes local criado com kind e não usa o
+kubeconfig corporativo.
+
+```bash
+# Instalar o Docker e o plugin Compose, caso ainda não estejam disponíveis
+sudo apt-get update
+sudo apt-get install -y docker.io docker-compose-v2
+sudo service docker start
+sudo usermod -aG docker "$USER"
+
+# Criar os arquivos de configuração locais
+cp -n 02_kubernetes/.env.example 02_kubernetes/.env
+cp -n 01_aplicacoes/.env.example 01_aplicacoes/.env
+
+# No mesmo terminal, ativar a participação no grupo docker
+newgrp docker
+```
+
+No arquivo `01_aplicacoes/.env`, use um índice público somente em redes que
+tenham acesso ao PyPI:
+
+```text
+PIP_INDEX_URL=https://pypi.org/simple
+PIP_CA_FILE=/etc/ssl/certs/ca-certificates.crt
+```
+
+Crie e configure o cluster completo:
+
+```bash
+sh 02_kubernetes/setup.sh
+```
+
+O setup cria o cluster `tsc-local`, instala Metrics Server, KEDA, Prometheus,
+MASA e o controlador KSE. Ele não substitui uma aplicação já instalada.
+
+### 2. Verificar a aplicação
+
+```bash
+02_kubernetes/bin/kubectl --kubeconfig 02_kubernetes/kubeconfig get nodes
+02_kubernetes/bin/kubectl --kubeconfig 02_kubernetes/kubeconfig get pods -A
+
+# Verificar o armazenamento compartilhado entre nós
+python3 02_kubernetes/test_storage.py
+```
+
+O teste de armazenamento deve informar que o `flock` e o SQLite funcionam entre
+os nós workers.
+
+Para abrir a API pelo navegador ou pelo Swagger:
+
+```bash
+02_kubernetes/bin/kubectl --kubeconfig 02_kubernetes/kubeconfig \
+  -n tsc-masa port-forward --address 127.0.0.1 svc/masa-producer 8082:80
+```
+
+Com o port-forward ativo, acesse `http://127.0.0.1:8082/docs`.
+
+### 3. Executar os perfis
+
+Os scripts abaixo trocam automaticamente o modo, submetem o lote, esperam as
+comparações terminarem e copiam os resultados para `04_resultado/runs/`.
+Não submeta outros trabalhos ao mesmo cluster durante uma execução.
+
+Perfil baixo, 5 comparações de 10.000 bases:
+
+```bash
+02_kubernetes/run/low.sh --scheduler kse
+02_kubernetes/run/low.sh --scheduler keda
+```
+
+Perfil médio, 20 comparações de 300.000 bases:
+
+```bash
+02_kubernetes/run/medium.sh --scheduler kse
+02_kubernetes/run/medium.sh --scheduler keda
+```
+
+Perfil alto, 50 comparações de 1.048.577 bases:
+
+```bash
+02_kubernetes/run/high.sh --scheduler kse --policy GreedyLB
+02_kubernetes/run/high.sh --scheduler keda
+```
+
+O perfil alto consome mais de 100 MiB somente nas entradas, além dos arquivos
+temporários e resultados de cada comparação. Ele não foi validado como uma
+execução completa e deve ser iniciado somente após verificar CPU, memória e
+espaço em disco.
+
+O modo KSE pode usar um algoritmo ou métrica alternativa:
+
+```bash
+02_kubernetes/run/low.sh --scheduler kse --policy GreedyLB --metric cpu
+02_kubernetes/run/low.sh --scheduler kse --policy RefineLB --metric memory
+```
+
+Para um teste pequeno com parâmetros personalizados:
+
+```bash
+02_kubernetes/run/low.sh --scheduler keda \
+  --requests 1 \
+  --sequence-length 1200
+```
+
+### 4. Executar manualmente o benchmark existente
+
+Esse modo não troca nem verifica o controlador. Use-o somente depois de ativar
+manualmente KSE ou KEDA:
+
+```bash
+# KSE
+python3 02_kubernetes/switch_experiment.py kse \
+  --policy GreedyLB --metric cpu
+
+python3 04_resultado/benchmark.py \
+  --base-url http://127.0.0.1:8082 \
+  --experiment exp1-kse
+
+# KEDA
+python3 02_kubernetes/switch_experiment.py keda
+
+python3 04_resultado/benchmark.py \
+  --base-url http://127.0.0.1:8082 \
+  --experiment exp2-keda
+```
+
+É necessário manter um port-forward ativo na porta 8082 para o benchmark
+manual.
+
+### 5. Trocar os controladores
+
+Troque o modo somente depois que a fila pendente e a fila em execução estiverem
+vazias:
+
+```bash
+python3 02_kubernetes/switch_experiment.py kse \
+  --policy GreedyLB --metric cpu
+
+python3 02_kubernetes/switch_experiment.py keda
+```
+
+Os scripts dos perfis já realizam essa troca e aplicam uma proteção contra
+execuções simultâneas.
+
+### 6. Consultar resultados
+
+Os arquivos principais de cada execução ficam em:
+
+```text
+02_kubernetes/results/runs/<run-id>/
+04_resultado/runs/<run-id>/
+```
+
+O diretório contém:
+
+- `run_info.json`: perfil, modo, horários e status;
+- `configuration.json`: configuração aplicada ao Kubernetes;
+- `submitted.jsonl`: IDs das comparações submetidas;
+- `comparisons.jsonl`: registros terminados;
+- `cluster.jsonl`: snapshots periódicos do cluster;
+- `metrics.csv` e `job_metrics.csv`: métricas agregadas e por trabalho.
+
+Para comparar execuções equivalentes já concluídas:
+
+```bash
+python3 04_resultado/benchmark.py compare \
+  04_resultado/runs/<run-id-kse> \
+  04_resultado/runs/<run-id-keda>
+```
+
 The two papers study different mechanisms: KSE rebalances pods between nodes, whereas KEDA adjusts the number of replicas. A local integration is available in [`../02_kubernetes/`](../02_kubernetes/), but a full-size comparative experiment has not yet been validated.
 
 ## Local cluster
