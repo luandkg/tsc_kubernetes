@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-02T14:22:49.910132+00:00",
+  "workload": {
+    "cluster": "kind-tsc-local",
+    "profile": "low",
+    "requests": 5,
+    "sequence_length_bases_each": 10000,
+    "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+    "consumer_timeout_seconds": 7200
+  },
+  "consumer_settings": {
+    "WORKER_COUNT": "10",
+    "OMP_NUM_THREADS": "1",
+    "POLL_INTERVAL_SECONDS": "1.5"
+  },
+  "input_runs": [
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141754315625Z-206de66c",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141808332986Z-2509e699",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141832126145Z-d316c2d5",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141852820028Z-a0cd1dc7",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141906229487Z-7b32f069",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141931084629Z-965bd309",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T141951072196Z-6b33a435",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142004363420Z-e1660eab",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142029278835Z-b53111ab",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142049319544Z-23b91753",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142102645604Z-f8a6c5e5",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142127434879Z-5b8997e1",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142147396451Z-7c8e9ddc",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142200696109Z-a2b96200",
+    "/workspace/exec/projeto/04_resultado/runs/20261202T142227521645Z-781ce6d7"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Resource usage is the total across consumer pods, averaged over available snapshots. Percent differences are (KEDA - KSE) / KSE * 100; missing and zero baselines are left blank."
+}
