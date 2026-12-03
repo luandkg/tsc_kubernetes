@@ -1,0 +1,2 @@
+timestamp,experiment,requests,completed,failed,sequence_length,batch_wall_seconds,avg_latency_seconds,p50_latency_seconds,p95_latency_seconds,avg_queue_seconds,avg_execution_seconds
+2026-12-03T14:37:12.096314+00:00,exp1-kse,20,20,0,29903,20.88959427480586,16.74802737236023,17.783581018447876,19.615211963653564,1.2477929830551147,15.500234389305115
