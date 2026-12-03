@@ -12,3 +12,7 @@
 - Sequências sintéticas; não representam espécies reais.
 - Perfis `medium` e `high` não executados por limite de memória.
 - Estatística descritiva; não há teste de significância.
+- Métricas de CPU e memória ausentes: a Metrics API não estava disponível durante os experimentos
+  (`kubectl top` retornou "Metrics API not available"); as colunas de CPU/memória ficaram vazias.
+- Carga trivial (lote de ~5,4 s; execução MASA ~0,35 s): diferenças entre estratégias refletem
+  fila e agendamento, não processamento.
