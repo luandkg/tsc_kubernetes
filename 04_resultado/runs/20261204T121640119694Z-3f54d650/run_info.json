@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-12-04T12:16:40.119808+00:00",
+  "status": "completed",
+  "profile": "medium",
+  "scheduler": "keda",
+  "policy": null,
+  "metric": null,
+  "requests": 20,
+  "sequence_length_bases_each": 29903,
+  "sequences": "real FASTA: NC_045512.2 (29903 bp, sha256 7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca) x MN996532.2 (29855 bp, sha256 0a2e5c9ea4fc35a0eba78e61f2ff3aa80586841420756280cf3e954ef56186c9)",
+  "sequence_lengths_bases": {
+    "a": 29903,
+    "b": 29855
+  },
+  "cluster": "kind-tsc-local",
+  "consumer_timeout_seconds": 7200,
+  "kse_results": null,
+  "finished_at": "2026-12-04T12:17:18.258683+00:00"
+}
