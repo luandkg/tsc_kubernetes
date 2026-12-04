@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-12-04T17:13:34.708187+00:00",
+  "status": "completed",
+  "profile": "low",
+  "scheduler": "kse",
+  "policy": "GreedyLB",
+  "metric": "cpu",
+  "requests": 5,
+  "sequence_length_bases_each": 40000,
+  "sequences": "real FASTA: NC_000913.3:1-40000 (40000 bp, sha256 f25d2c0ad8c3811e7197a6ddfef878af9743fd3d691dcf6d49808b85bca0ebc4) x NC_003197.2:1-40000 (40000 bp, sha256 a4aad711704d811611d63e26def86fc23b1b0d9b792ef980c50d5dfbd2ebd05d)",
+  "sequence_lengths_bases": {
+    "a": 40000,
+    "b": 40000
+  },
+  "cluster": "kind-tsc-local",
+  "consumer_timeout_seconds": 7200,
+  "kse_results": "/workspace/exec/T5/projeto/02_kubernetes/results/kse/20261204T171348841723Z",
+  "finished_at": "2026-12-04T17:14:03.591422+00:00"
+}

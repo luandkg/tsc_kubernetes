@@ -1,0 +1,17 @@
+tipo,grupo,baseline,metrica,media_grupo,media_baseline,diferenca_pct,p_permutacao
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,throughput,0.47578134939103583,0.47483343399952,0.19963113876197677,0.6276744651069786
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,avg_latency_seconds,8.246657381057739,7.703854322433472,7.045863484770676,0.1939612077584483
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,p95_latency_seconds,8.29917221069336,7.733535385131836,7.314078198297168,0.17156568686262746
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,avg_queue_seconds,0.9574233245849609,0.9534780883789062,0.4137731379608673,1.0
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,avg_execution_seconds,7.289234056472778,6.750376234054565,7.982633911570165,0.09158168366326734
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,replicas_ready_media,2,1,100.0,0.0065986802639472104
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,concentracao_max_no,0.5,1.0,-50.0,0.008998200359928014
+estrategia_vs_baseline,low-bacteria/bacteria/greedy,low-bacteria/bacteria/keda,nos_distintos,2,1,100.0,0.006998600279944011
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,throughput,0.4747897460204209,0.47483343399952,-0.009200695648389877,0.9916016796640672
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,avg_latency_seconds,8.627137594223022,7.703854322433472,11.984692767371884,0.021395720855828835
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,p95_latency_seconds,8.697674894332886,7.733535385131836,12.466995509643157,0.015596880623875225
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,avg_queue_seconds,1.2499657917022704,0.9534780883789062,31.09538718686756,0.20455908818236354
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,avg_execution_seconds,7.377171802520752,6.750376234054565,9.285342723626329,0.054789042191561686
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,replicas_ready_media,2,1,100.0,0.008398320335932814
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,concentracao_max_no,0.5,1.0,-50.0,0.007798440311937612
+estrategia_vs_baseline,low-bacteria/bacteria/refine,low-bacteria/bacteria/keda,nos_distintos,2,1,100.0,0.008998200359928014
