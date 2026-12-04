@@ -34,6 +34,18 @@ def timestamp() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
+def read_fasta(path: str) -> tuple[str, str, str]:
+    """Le um FASTA de registro unico; retorna (sequencia, acesso, sha256)."""
+    import hashlib
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    if not lines or not lines[0].startswith(">"):
+        raise ValueError(f"{path}: arquivo FASTA invalido.")
+    sequence = "".join(line.strip() for line in lines[1:]).upper()
+    if not sequence or set(sequence) - set("ACGTN"):
+        raise ValueError(f"{path}: sequencia vazia ou com simbolos fora de ACGTN.")
+    return sequence, lines[0][1:].split()[0], hashlib.sha256(sequence.encode()).hexdigest()
+
+
 def append_json(path: Path, value: dict) -> None:
     with path.open("a", encoding="utf-8") as file:
         file.write(json.dumps(value) + "\n")
@@ -130,6 +142,20 @@ def execute(args: argparse.Namespace) -> Path:
     requests, length = PROFILES[args.profile]
     requests = args.requests if args.requests is not None else requests
     length = args.sequence_length if args.sequence_length is not None else length
+    seq_a = seq_b = lengths = None
+    sequences = "repeated ACTG and ACTA; synthetic, deterministic"
+    fasta_a, fasta_b = getattr(args, "fasta_a", None), getattr(args, "fasta_b", None)
+    if fasta_a or fasta_b:
+        if not (fasta_a and fasta_b):
+            raise ValueError("Use --fasta-a e --fasta-b em conjunto.")
+        if args.sequence_length is not None:
+            raise ValueError("--sequence-length nao se aplica a sequencias FASTA.")
+        seq_a, acc_a, sha_a = read_fasta(fasta_a)
+        seq_b, acc_b, sha_b = read_fasta(fasta_b)
+        length = max(len(seq_a), len(seq_b))
+        lengths = {"a": len(seq_a), "b": len(seq_b)}
+        sequences = (f"real FASTA: {acc_a} ({len(seq_a)} bp, sha256 {sha_a}) x "
+                     f"{acc_b} ({len(seq_b)} bp, sha256 {sha_b})")
     if requests < 1 or length < 10:
         raise ValueError("Requests must be positive and sequence length must be at least 10.")
     if args.profile == "high" and length <= 1_048_576:
@@ -144,7 +170,7 @@ def execute(args: argparse.Namespace) -> Path:
         "scheduler": args.scheduler, "policy": args.policy if args.scheduler == "kse" else None,
         "metric": args.metric if args.scheduler == "kse" else None,
         "requests": requests, "sequence_length_bases_each": length,
-        "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+        "sequences": sequences, "sequence_lengths_bases": lengths,
         "cluster": "kind-tsc-local", "consumer_timeout_seconds": None,
         "kse_results": None,
     }
@@ -183,7 +209,8 @@ def execute(args: argparse.Namespace) -> Path:
             process, base_url = start_forward(directory / "port-forward.log")
             label = "exp1-kse" if args.scheduler == "kse" else "exp2-keda"
             repeats = (length + 3) // 4
-            seq_a, seq_b = ("ACTG" * repeats)[:length], ("ACTA" * repeats)[:length]
+            if seq_a is None:
+                seq_a, seq_b = ("ACTG" * repeats)[:length], ("ACTA" * repeats)[:length]
             started = time.monotonic()
             pending = set()
             comparisons = []
@@ -241,6 +268,8 @@ def main() -> None:
     parser.add_argument("--metric", choices=("cpu", "memory"), default="cpu")
     parser.add_argument("--requests", type=int)
     parser.add_argument("--sequence-length", type=int)
+    parser.add_argument("--fasta-a", help="FASTA real da sequencia A (substitui a sintetica).")
+    parser.add_argument("--fasta-b", help="FASTA real da sequencia B (substitui a sintetica).")
     args = parser.parse_args()
     try:
         directory = execute(args)

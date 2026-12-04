@@ -1,0 +1,92 @@
+# ------------------------------------------------------------------
+# Ambiente local e credenciais
+# ------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+*.secrets
+
+# ------------------------------------------------------------------
+# Python
+# ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# ------------------------------------------------------------------
+# Dados, sequências e bases locais
+# ------------------------------------------------------------------
+data/
+datasets/
+sequences/
+*.fasta
+*.fa
+*.fna
+*.fastq
+*.fq
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# ------------------------------------------------------------------
+# Resultados e arquivos temporários de experimentos
+# ------------------------------------------------------------------
+results/
+output/
+outputs/
+work.tmp/
+tmp/
+*.log
+*.pid
+
+# ------------------------------------------------------------------
+# Artefatos de compilação C/C++ e autotools
+# Mantêm-se no Git os fontes, Makefile.am, Makefile.in e configure.
+# ------------------------------------------------------------------
+*.o
+*.a
+*.so
+*.so.*
+*.lo
+*.la
+.deps/
+.libs/
+config.log
+config.status
+config.cache
+stamp-h1
+
+# Binário compilado do MASA
+01_aplicacoes/masa-openmp/masa-openmp
+
+# ------------------------------------------------------------------
+# Ferramentas e estado local do cluster experimental
+# ------------------------------------------------------------------
+02_kubernetes/.tools/
+02_kubernetes/.kube/
+02_kubernetes/kubeconfig*
+02_kubernetes/results/
+02_kubernetes/data/
+02_kubernetes/*.pid
+
+# ------------------------------------------------------------------
+# Editores e sistema operacional
+# ------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Resultados curados em 04_resultado (diretorio unico por execucao) sao versionados
+!04_resultado/**/*.log

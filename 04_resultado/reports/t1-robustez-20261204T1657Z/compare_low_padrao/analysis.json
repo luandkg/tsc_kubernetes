@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-12-04T16:57:35.444781+00:00",
+  "workload": {
+    "cluster": "kind-tsc-local",
+    "profile": "low",
+    "requests": 5,
+    "sequence_length_bases_each": 10359,
+    "sequences": "real FASTA: NC_001802.1 (9181 bp, sha256 0cfba8731832840b1328eac809832dc2b51586d242b5236887f35ae0ae855ea6) x NC_001722.1 (10359 bp, sha256 63f5981431b47f27d5b8e58d04469368412e72f379c75b0a6c19d5ce0842a246)",
+    "consumer_timeout_seconds": 7200
+  },
+  "consumer_settings": {
+    "WORKER_COUNT": "10",
+    "OMP_NUM_THREADS": "1",
+    "POLL_INTERVAL_SECONDS": "1.5"
+  },
+  "input_runs": [
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T161813224200Z-dbde1255",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T161838191835Z-1ddf2b45",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T161902322018Z-72f0a13d",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T161923118575Z-d2149762",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T161934122861Z-fc9faa08",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T161949581560Z-8249bc0b",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162013576821Z-33c367a8",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162037513941Z-ebf604a0",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162101826896Z-335ed628",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162122414691Z-61f94f3b",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162133412567Z-4b33282c",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162144537454Z-8d09dc5b",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162158917893Z-3fa428cc",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162223158578Z-a30785ac",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162247718456Z-8e954c22",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162315097504Z-0d385993",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162339074145Z-1bbc7edb",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162403096373Z-04e5ea19",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162423900783Z-9745c16e",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162439382866Z-df947ce7",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162503481256Z-523857a3",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162524195511Z-8dd280f5",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162538333857Z-396f81c7",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162559268456Z-3671f570",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162614482204Z-c78355d5",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162638571478Z-533b1549",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162702670463Z-e26a93be",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162723362228Z-e85523c6",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162735973507Z-f1a46c54",
+    "/workspace/exec/T1/projeto/04_resultado/runs/20261204T162753898402Z-6d4b0d63"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Resource usage is the total across consumer pods, averaged over available snapshots. Percent differences are (KEDA - KSE) / KSE * 100; missing and zero baselines are left blank."
+}

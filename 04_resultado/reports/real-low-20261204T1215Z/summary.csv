@@ -1,0 +1,4 @@
+scheduler,policy,metric,repetitions,requests_total,completed_total,failed_total,mean_failure_percent,mean_throughput_completed_per_second,mean_avg_latency_seconds,mean_p50_latency_seconds,mean_p95_latency_seconds,mean_avg_queue_seconds,mean_avg_execution_seconds,mean_batch_wall_seconds,mean_avg_ready_replicas,mean_avg_consumer_cpu_millicores,mean_avg_consumer_memory_mib,runs_with_consumer_usage
+keda,,,5,25,25,0,0.0,0.9260847338291336,0.7499289608001709,0.7464869976043701,0.7823697566986084,0.40497789382934574,0.34495106697082517,5.399272568803281,1,,,0
+kse,GreedyLB,cpu,5,25,25,0,0.0,0.9273735513090682,1.537907371520996,1.5330999374389649,1.5561319828033446,1.187214479446411,0.350692892074585,5.391595938801766,2,,,0
+kse,RefineLB,cpu,5,25,25,0,0.0,0.9210640958176696,1.2460727787017822,1.2346213817596436,1.287757444381714,0.8905471801757813,0.35552559852600096,5.428719854447991,2,202.0,69.0,1

@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 WORKDIR /opt/src/masa-openmp
 COPY masa-openmp /opt/src/masa-openmp
-RUN ./configure && make -j"$(nproc)"
+RUN autoreconf -fiv && ./configure && make -j2
 
 WORKDIR /app
 COPY masa-consumer/requirements.txt /app/requirements.txt

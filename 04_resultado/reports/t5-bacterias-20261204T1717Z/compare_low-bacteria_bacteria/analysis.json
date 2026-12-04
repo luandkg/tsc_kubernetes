@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-04T17:17:34.864072+00:00",
+  "workload": {
+    "cluster": "kind-tsc-local",
+    "profile": "low",
+    "requests": 5,
+    "sequence_length_bases_each": 40000,
+    "sequences": "real FASTA: NC_000913.3:1-40000 (40000 bp, sha256 f25d2c0ad8c3811e7197a6ddfef878af9743fd3d691dcf6d49808b85bca0ebc4) x NC_003197.2:1-40000 (40000 bp, sha256 a4aad711704d811611d63e26def86fc23b1b0d9b792ef980c50d5dfbd2ebd05d)",
+    "consumer_timeout_seconds": 7200
+  },
+  "consumer_settings": {
+    "WORKER_COUNT": "10",
+    "OMP_NUM_THREADS": "1",
+    "POLL_INTERVAL_SECONDS": "1.5"
+  },
+  "input_runs": [
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171116908020Z-df29d2ab",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171143769897Z-360e1af7",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171159851477Z-30a76012",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171215953329Z-d4d63de0",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171236489699Z-430694bc",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171305867888Z-22ed042e",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171334708075Z-d0577e5f",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171403790858Z-2ecaf32f",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171432936008Z-8b586cf3",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171501886044Z-6d818192",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171531291979Z-b350c23d",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171602798981Z-efb5e243",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171633175072Z-2064f467",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171658971264Z-d5c45ad5",
+    "/workspace/exec/T5/projeto/04_resultado/runs/20261204T171715080225Z-dbcd0d50"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Resource usage is the total across consumer pods, averaged over available snapshots. Percent differences are (KEDA - KSE) / KSE * 100; missing and zero baselines are left blank."
+}

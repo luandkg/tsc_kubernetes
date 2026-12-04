@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-02T14:20:49.319673+00:00",
+  "status": "completed",
+  "profile": "low",
+  "scheduler": "kse",
+  "policy": "GreedyLB",
+  "metric": "cpu",
+  "requests": 5,
+  "sequence_length_bases_each": 10000,
+  "sequences": "repeated ACTG and ACTA; synthetic, deterministic",
+  "cluster": "kind-tsc-local",
+  "consumer_timeout_seconds": 7200,
+  "kse_results": "/workspace/exec/projeto/02_kubernetes/results/kse/20261202T142053000925Z",
+  "finished_at": "2026-12-02T14:21:02.546291+00:00"
+}

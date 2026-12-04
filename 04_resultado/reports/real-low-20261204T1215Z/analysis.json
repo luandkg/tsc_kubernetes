@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-04T12:15:30.183465+00:00",
+  "workload": {
+    "cluster": "kind-tsc-local",
+    "profile": "low",
+    "requests": 5,
+    "sequence_length_bases_each": 10359,
+    "sequences": "real FASTA: NC_001802.1 (9181 bp, sha256 0cfba8731832840b1328eac809832dc2b51586d242b5236887f35ae0ae855ea6) x NC_001722.1 (10359 bp, sha256 63f5981431b47f27d5b8e58d04469368412e72f379c75b0a6c19d5ce0842a246)",
+    "consumer_timeout_seconds": 7200
+  },
+  "consumer_settings": {
+    "WORKER_COUNT": "10",
+    "OMP_NUM_THREADS": "1",
+    "POLL_INTERVAL_SECONDS": "1.5"
+  },
+  "input_runs": [
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121035243761Z-683c3d3e",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121050149760Z-4886bf6b",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121115119937Z-ed0d3442",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121136443425Z-a70c4e04",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121150069182Z-41abd1e3",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121214821761Z-eaa661ed",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121235619938Z-56c173c9",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121249294851Z-98a4596d",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121313916290Z-2f656fec",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121334753480Z-60e6463e",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121348334354Z-4e025fc9",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121413008262Z-5599048d",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121432965506Z-fec126df",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121446496067Z-d5705403",
+    "/workspace/exec/projeto/04_resultado/runs/20261204T121510175673Z-1d2587e7"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Resource usage is the total across consumer pods, averaged over available snapshots. Percent differences are (KEDA - KSE) / KSE * 100; missing and zero baselines are left blank."
+}
