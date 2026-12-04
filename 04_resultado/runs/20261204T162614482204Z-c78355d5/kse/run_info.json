@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-04T16:26:28.753620+00:00",
+  "algorithm": "RefineLB",
+  "metric": "cpu",
+  "initial_placement": "spread",
+  "source_revision": "def0b81b37953535213fc1b3d1bf04649a353b72",
+  "scheduler_patch": "30-second misfire grace, coalescing, and continuous scheduler loop",
+  "cluster": "kind-tsc-local"
+}
