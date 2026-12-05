@@ -90,3 +90,6 @@ Thumbs.db
 
 # Resultados curados em 04_resultado (diretorio unico por execucao) sao versionados
 !04_resultado/**/*.log
+
+# FASTA usados nos experimentos: versionados a pedido do autor
+!03_experimentos/dados/*.fasta
