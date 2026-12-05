@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-05T04:41:55.852169+00:00",
+  "workload": {
+    "cluster": "kind-tsc-local",
+    "profile": "medium",
+    "requests": 20,
+    "sequence_length_bases_each": 29903,
+    "sequences": "real FASTA: NC_045512.2 (29903 bp, sha256 7d5621cd3b3e498d0c27fcca9d3d3c5168c7f3d3f9776f3005c7011bd90068ca) x MN996532.2 (29855 bp, sha256 0a2e5c9ea4fc35a0eba78e61f2ff3aa80586841420756280cf3e954ef56186c9)",
+    "consumer_timeout_seconds": 7200
+  },
+  "consumer_settings": {
+    "WORKER_COUNT": "10",
+    "OMP_NUM_THREADS": "1",
+    "POLL_INTERVAL_SECONDS": "1.5"
+  },
+  "input_runs": [
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T035143841293Z-0c3f8ec0",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T035322091200Z-76748d01",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T035456409588Z-4c3d8e73",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T035747522313Z-5b73d984",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T035919006440Z-21108747",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T040050073864Z-8406ade3",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T040228562421Z-ba7ce5ed",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T040406200217Z-6ea3898a",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T040535912764Z-42b87b65",
+    "/workspace/exec/T4/projeto/04_resultado/runs/20261205T040632228941Z-a992aa1b"
+  ],
+  "method": "Arithmetic mean of per-run metrics; failed jobs are included in latency and queue metrics. Resource usage is the total across consumer pods, averaged over available snapshots. Percent differences are (KEDA - KSE) / KSE * 100; missing and zero baselines are left blank."
+}

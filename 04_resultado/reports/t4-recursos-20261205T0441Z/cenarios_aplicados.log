@@ -1,0 +1,398 @@
+CENARIO [T4] deploy|json|[{"op":"add","path":"/spec/template/spec/containers/0/resources","value":{"requests":{"cpu":"1"}}}]
+03:36:30 deployment.apps/masa-consumer patched (no change)
+03:36:32 deployment.apps/masa-consumer patched (no change)
+03:36:33 deployment.apps/masa-consumer patched (no change)
+03:36:33 deployment.apps/masa-consumer patched (no change)
+03:36:34 deployment.apps/masa-consumer patched (no change)
+03:36:34 deployment.apps/masa-consumer patched (no change)
+03:37:00 deployment.apps/masa-consumer patched (no change)
+03:37:01 deployment.apps/masa-consumer patched (no change)
+03:37:01 deployment.apps/masa-consumer patched (no change)
+03:37:01 deployment.apps/masa-consumer patched (no change)
+03:37:01 deployment.apps/masa-consumer patched (no change)
+03:37:03 deployment.apps/masa-consumer patched (no change)
+03:37:38 deployment.apps/masa-consumer patched (no change)
+03:37:40 deployment.apps/masa-consumer patched (no change)
+03:37:40 deployment.apps/masa-consumer patched (no change)
+03:37:41 deployment.apps/masa-consumer patched (no change)
+03:37:41 deployment.apps/masa-consumer patched (no change)
+03:38:11 deployment.apps/masa-consumer patched (no change)
+03:38:14 deployment.apps/masa-consumer patched (no change)
+03:38:14 deployment.apps/masa-consumer patched (no change)
+03:38:15 deployment.apps/masa-consumer patched (no change)
+03:38:15 deployment.apps/masa-consumer patched (no change)
+03:38:41 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+03:38:42 deployment.apps/masa-consumer patched (no change)
+03:38:42 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:40:02
+NAME                             READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-869bd6f87d-5nh2v   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-869bd6f87d-bqn86   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+03:40:02 deployment.apps/masa-consumer patched (no change)
+03:40:02 deployment.apps/masa-consumer patched (no change)
+03:40:04 deployment.apps/masa-consumer patched (no change)
+03:40:40 deployment.apps/masa-consumer patched (no change)
+03:40:42 deployment.apps/masa-consumer patched (no change)
+03:40:42 deployment.apps/masa-consumer patched (no change)
+03:40:42 deployment.apps/masa-consumer patched (no change)
+03:40:42 deployment.apps/masa-consumer patched (no change)
+03:40:44 deployment.apps/masa-consumer patched (no change)
+03:41:24 deployment.apps/masa-consumer patched (no change)
+03:41:26 deployment.apps/masa-consumer patched (no change)
+03:41:27 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:41:28 deployment.apps/masa-consumer patched (no change)
+03:41:28 deployment.apps/masa-consumer patched (no change)
+03:41:54 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+03:41:56 deployment.apps/masa-consumer patched (no change)
+03:41:56 deployment.apps/masa-consumer patched (no change)
+03:41:56 deployment.apps/masa-consumer patched (no change)
+03:41:56 deployment.apps/masa-consumer patched (no change)
+03:41:57 deployment.apps/masa-consumer patched (no change)
+03:42:32 deployment.apps/masa-consumer patched (no change)
+03:42:33 deployment.apps/masa-consumer patched (no change)
+03:42:33 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:42:34 deployment.apps/masa-consumer patched (no change)
+03:42:34 deployment.apps/masa-consumer patched (no change)
+03:42:59 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+03:43:00 deployment.apps/masa-consumer patched (no change)
+03:43:00 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:44:20
+NAME                             READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-869bd6f87d-7xhnn   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-869bd6f87d-wkpwc   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+03:44:21 deployment.apps/masa-consumer patched (no change)
+03:44:21 deployment.apps/masa-consumer patched (no change)
+03:44:22 deployment.apps/masa-consumer patched (no change)
+03:44:56 deployment.apps/masa-consumer patched (no change)
+03:44:58 deployment.apps/masa-consumer patched (no change)
+03:44:58 deployment.apps/masa-consumer patched (no change)
+03:44:59 deployment.apps/masa-consumer patched (no change)
+03:44:59 deployment.apps/masa-consumer patched (no change)
+03:45:26 deployment.apps/masa-consumer patched (no change)
+03:45:28 deployment.apps/masa-consumer patched (no change)
+03:45:28 deployment.apps/masa-consumer patched (no change)
+03:45:28 deployment.apps/masa-consumer patched (no change)
+03:45:28 deployment.apps/masa-consumer patched (no change)
+03:45:30 deployment.apps/masa-consumer patched (no change)
+CENARIO [T4] deploy|json|[{"op":"add","path":"/spec/template/spec/containers/0/resources","value":{"requests":{"cpu":"250m"},"limits":{"cpu":"500m"}}}]
+03:45:56 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:47:16
+NAME                             READY   STATUS    RESTARTS   AGE    IP            NODE                NOMINATED NODE   READINESS GATES
+masa-consumer-869bd6f87d-hcfd5   1/1     Running   0          108s   10.244.1.19   tsc-local-worker    <none>           <none>
+masa-consumer-869bd6f87d-jwhmk   1/1     Running   0          108s   10.244.3.17   tsc-local-worker2   <none>           <none>
+masa-consumer-fb9dcf98-lf8pv     0/1     Pending   0          80s    <none>        <none>              <none>           <none>
+03:47:28 deployment.apps/masa-consumer patched (no change)
+03:47:29 deployment.apps/masa-consumer patched (no change)
+03:47:30 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:47:31 deployment.apps/masa-consumer patched (no change)
+03:47:31 deployment.apps/masa-consumer patched (no change)
+03:49:13 deployment.apps/masa-consumer patched (no change)
+03:49:14 deployment.apps/masa-consumer patched (no change)
+03:49:14 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:50:34
+NAME                           READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-fb9dcf98-967vf   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-fb9dcf98-lcmzl   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+03:50:34 deployment.apps/masa-consumer patched (no change)
+03:50:34 deployment.apps/masa-consumer patched (no change)
+03:50:36 deployment.apps/masa-consumer patched (no change)
+03:51:55 deployment.apps/masa-consumer patched (no change)
+03:51:56 deployment.apps/masa-consumer patched (no change)
+03:51:56 deployment.apps/masa-consumer patched (no change)
+03:51:56 deployment.apps/masa-consumer patched (no change)
+03:51:57 deployment.apps/masa-consumer patched (no change)
+03:51:59 deployment.apps/masa-consumer patched (no change)
+03:53:33 deployment.apps/masa-consumer patched (no change)
+03:53:34 deployment.apps/masa-consumer patched (no change)
+03:53:35 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:53:36 deployment.apps/masa-consumer patched (no change)
+03:53:36 deployment.apps/masa-consumer patched (no change)
+03:54:58 deployment.apps/masa-consumer patched (no change)
+03:55:00 deployment.apps/masa-consumer patched (no change)
+03:55:00 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:56:21
+NAME                           READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-fb9dcf98-6cc4d   0/1     Pending   0          81s   <none>   <none>   <none>           <none>
+masa-consumer-fb9dcf98-jgzkb   0/1     Pending   0          81s   <none>   <none>   <none>           <none>
+03:56:21 deployment.apps/masa-consumer patched (no change)
+03:56:21 deployment.apps/masa-consumer patched (no change)
+03:56:23 deployment.apps/masa-consumer patched (no change)
+03:57:59 deployment.apps/masa-consumer patched (no change)
+03:58:02 deployment.apps/masa-consumer patched (no change)
+03:58:02 deployment.apps/masa-consumer patched (no change)
+03:58:02 deployment.apps/masa-consumer patched (no change)
+03:58:02 deployment.apps/masa-consumer patched (no change)
+03:58:04 deployment.apps/masa-consumer patched (no change)
+03:59:31 deployment.apps/masa-consumer patched (no change)
+03:59:33 deployment.apps/masa-consumer patched (no change)
+03:59:33 deployment.apps/masa-consumer patched (no change)
+03:59:33 deployment.apps/masa-consumer patched (no change)
+03:59:33 deployment.apps/masa-consumer patched (no change)
+03:59:35 deployment.apps/masa-consumer patched (no change)
+04:01:02 deployment.apps/masa-consumer patched (no change)
+04:01:04 deployment.apps/masa-consumer patched (no change)
+04:01:04 deployment.apps/masa-consumer patched (no change)
+04:01:05 deployment.apps/masa-consumer patched (no change)
+04:01:05 deployment.apps/masa-consumer patched (no change)
+04:01:07 deployment.apps/masa-consumer patched (no change)
+04:02:41 deployment.apps/masa-consumer patched (no change)
+04:02:43 deployment.apps/masa-consumer patched (no change)
+04:02:43 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:02:45 deployment.apps/masa-consumer patched (no change)
+04:02:45 deployment.apps/masa-consumer patched (no change)
+04:04:12 deployment.apps/masa-consumer patched (no change)
+04:04:15 deployment.apps/masa-consumer patched (no change)
+04:04:15 deployment.apps/masa-consumer patched (no change)
+04:04:17 deployment.apps/masa-consumer patched (no change)
+04:04:18 deployment.apps/masa-consumer patched (no change)
+04:05:38 deployment.apps/masa-consumer patched (no change)
+04:05:41 deployment.apps/masa-consumer patched (no change)
+04:05:41 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:05:43 deployment.apps/masa-consumer patched (no change)
+04:05:43 deployment.apps/masa-consumer patched (no change)
+04:06:39 deployment.apps/masa-consumer patched (no change)
+04:06:42 deployment.apps/masa-consumer patched (no change)
+04:06:43 deployment.apps/masa-consumer patched (no change)
+04:06:45 deployment.apps/masa-consumer patched (no change)
+04:06:46 deployment.apps/masa-consumer patched (no change)
+CENARIO [T4] deploy|json|[{"op":"add","path":"/spec/template/spec/containers/0/resources","value":{"requests":{"cpu":"500m"},"limits":{"cpu":"1"}}}]
+04:07:50 deployment.apps/masa-consumer patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 2 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 3 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 3 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 3 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 3 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 3 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 3 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 4 out of 5 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 2 old replicas are pending termination...
+Waiting for deployment "masa-consumer" rollout to finish: 2 old replicas are pending termination...
+Waiting for deployment "masa-consumer" rollout to finish: 2 old replicas are pending termination...
+Waiting for deployment "masa-consumer" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "masa-consumer" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "masa-consumer" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "masa-consumer" rollout to finish: 4 of 5 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:07:57 deployment.apps/masa-consumer patched (no change)
+04:07:59 deployment.apps/masa-consumer patched (no change)
+04:07:59 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:08:01 deployment.apps/masa-consumer patched (no change)
+04:08:01 deployment.apps/masa-consumer patched (no change)
+04:08:46 deployment.apps/masa-consumer patched (no change)
+04:08:50 deployment.apps/masa-consumer patched (no change)
+04:08:50 deployment.apps/masa-consumer patched (no change)
+04:08:50 deployment.apps/masa-consumer patched (no change)
+04:08:50 deployment.apps/masa-consumer patched (no change)
+04:08:54 deployment.apps/masa-consumer patched (no change)
+04:09:56 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+04:10:00 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+04:10:00 deployment.apps/masa-consumer patched (no change)
+04:10:03 deployment.apps/masa-consumer patched (no change)
+04:10:04 deployment.apps/masa-consumer patched (no change)
+04:11:03 deployment.apps/masa-consumer patched (no change)
+04:11:06 deployment.apps/masa-consumer patched (no change)
+04:11:06 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 04:12:26
+NAME                            READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-df9575489-fqv6d   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-df9575489-jn8tm   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+04:12:26 deployment.apps/masa-consumer patched (no change)
+04:12:26 deployment.apps/masa-consumer patched (no change)
+04:12:40 deployment.apps/masa-consumer patched (no change)
+04:13:38 deployment.apps/masa-consumer patched (no change)
+04:13:40 deployment.apps/masa-consumer patched (no change)
+04:13:40 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:13:41 deployment.apps/masa-consumer patched (no change)
+04:13:41 deployment.apps/masa-consumer patched (no change)
+04:14:40 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+04:14:43 deployment.apps/masa-consumer patched (no change)
+04:14:43 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:14:44 deployment.apps/masa-consumer patched (no change)
+04:14:44 deployment.apps/masa-consumer patched (no change)
+04:16:01 deployment.apps/masa-consumer patched (no change)
+04:16:07 deployment.apps/masa-consumer patched (no change)
+04:16:07 deployment.apps/masa-consumer patched (no change)
+04:16:20 deployment.apps/masa-consumer patched (no change)
+04:16:21 deployment.apps/masa-consumer patched (no change)
+04:17:19 deployment.apps/masa-consumer patched (no change)
+04:17:21 deployment.apps/masa-consumer patched (no change)
+04:17:22 deployment.apps/masa-consumer patched (no change)
+04:17:22 deployment.apps/masa-consumer patched (no change)
+04:17:22 deployment.apps/masa-consumer patched (no change)
+04:17:24 deployment.apps/masa-consumer patched (no change)
+04:18:29 deployment.apps/masa-consumer patched (no change)
+04:18:33 deployment.apps/masa-consumer patched (no change)
+04:18:34 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 04:19:54
+NAME                            READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-df9575489-mqvtz   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-df9575489-q6fxr   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+04:19:55 deployment.apps/masa-consumer patched (no change)
+04:19:55 deployment.apps/masa-consumer patched (no change)
+04:19:57 deployment.apps/masa-consumer patched (no change)
+04:20:58 deployment.apps/masa-consumer patched (no change)
+04:21:01 deployment.apps/masa-consumer patched (no change)
+04:21:02 deployment.apps/masa-consumer patched (no change)
+04:21:02 deployment.apps/masa-consumer patched (no change)
+04:21:02 deployment.apps/masa-consumer patched (no change)
+04:21:04 deployment.apps/masa-consumer patched (no change)
+04:22:08 deployment.apps/masa-consumer patched (no change)
+04:22:12 deployment.apps/masa-consumer patched (no change)
+04:22:12 deployment.apps/masa-consumer patched (no change)
+04:22:14 deployment.apps/masa-consumer patched (no change)
+04:22:14 deployment.apps/masa-consumer patched (no change)
+04:23:04 deployment.apps/masa-consumer patched (no change)
+04:23:07 deployment.apps/masa-consumer patched (no change)
+04:23:07 deployment.apps/masa-consumer patched (no change)
+04:23:08 deployment.apps/masa-consumer patched (no change)
+04:23:08 deployment.apps/masa-consumer patched (no change)
+04:23:10 deployment.apps/masa-consumer patched (no change)
+CENARIO [T4] deploy|json|[{"op":"add","path":"/spec/template/spec/containers/0/resources","value":{"requests":{"cpu":"1"},"limits":{"cpu":"2"}}}]
+04:24:04 deployment.apps/masa-consumer patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 04:25:24
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE                NOMINATED NODE   READINESS GATES
+masa-consumer-7555bf8b6d-64mbp   0/1     Pending   0          80s     <none>        <none>              <none>           <none>
+masa-consumer-df9575489-6dz6r    1/1     Running   0          2m17s   10.244.1.56   tsc-local-worker    <none>           <none>
+masa-consumer-df9575489-m64kn    1/1     Running   0          2m17s   10.244.3.65   tsc-local-worker2   <none>           <none>
+04:25:46 deployment.apps/masa-consumer patched (no change)
+04:25:49 deployment.apps/masa-consumer patched (no change)
+04:25:49 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:25:52 deployment.apps/masa-consumer patched (no change)
+04:25:52 deployment.apps/masa-consumer patched (no change)
+04:26:38 deployment.apps/masa-consumer patched (no change)
+04:26:41 deployment.apps/masa-consumer patched (no change)
+04:26:41 deployment.apps/masa-consumer patched (no change)
+04:26:42 deployment.apps/masa-consumer patched (no change)
+04:26:42 deployment.apps/masa-consumer patched (no change)
+04:26:58 deployment.apps/masa-consumer patched (no change)
+04:28:00 deployment.apps/masa-consumer patched (no change)
+04:28:04 deployment.apps/masa-consumer patched (no change)
+04:28:04 deployment.apps/masa-consumer patched (no change)
+04:28:04 deployment.apps/masa-consumer patched (no change)
+04:28:04 deployment.apps/masa-consumer patched (no change)
+04:28:18 deployment.apps/masa-consumer patched (no change)
+04:29:12 deployment.apps/masa-consumer patched (no change)
+04:29:16 deployment.apps/masa-consumer patched (no change)
+04:29:17 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 04:30:37
+NAME                             READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-7555bf8b6d-djz7x   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-7555bf8b6d-p9tm6   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+04:30:37 deployment.apps/masa-consumer patched (no change)
+04:30:37 deployment.apps/masa-consumer patched (no change)
+04:30:40 deployment.apps/masa-consumer patched (no change)
+04:31:39 deployment.apps/masa-consumer patched (no change)
+04:31:43 deployment.apps/masa-consumer patched (no change)
+04:31:43 deployment.apps/masa-consumer patched (no change)
+04:31:43 deployment.apps/masa-consumer patched (no change)
+04:31:43 deployment.apps/masa-consumer patched (no change)
+04:31:45 deployment.apps/masa-consumer patched (no change)
+04:32:45 deployment.apps/masa-consumer patched (no change)
+04:32:47 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+04:32:47 deployment.apps/masa-consumer patched (no change)
+04:32:49 deployment.apps/masa-consumer patched (no change)
+04:32:49 deployment.apps/masa-consumer patched (no change)
+04:33:32 deployment.apps/masa-consumer patched (no change)
+04:33:35 deployment.apps/masa-consumer patched (no change)
+04:33:35 deployment.apps/masa-consumer patched (no change)
+04:33:37 deployment.apps/masa-consumer patched (no change)
+04:33:37 deployment.apps/masa-consumer patched (no change)
+04:34:19 deployment.apps/masa-consumer patched (no change)
+04:34:22 deployment.apps/masa-consumer patched (no change)
+04:34:22 deployment.apps/masa-consumer patched (no change)
+04:34:23 deployment.apps/masa-consumer patched (no change)
+04:34:24 deployment.apps/masa-consumer patched (no change)
+04:35:15 deployment.apps/masa-consumer patched
+deployment "masa-consumer" successfully rolled out
+04:35:17 deployment.apps/masa-consumer patched (no change)
+04:35:17 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 04:36:37
+NAME                             READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-7555bf8b6d-296x6   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-7555bf8b6d-g2vvc   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+04:36:38 deployment.apps/masa-consumer patched (no change)
+04:36:38 deployment.apps/masa-consumer patched (no change)
+04:36:41 deployment.apps/masa-consumer patched (no change)
+04:37:43 deployment.apps/masa-consumer patched (no change)
+04:37:44 deployment.apps/masa-consumer patched (no change)
+04:37:45 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 04:39:05
+NAME                             READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+masa-consumer-7555bf8b6d-prcp6   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+masa-consumer-7555bf8b6d-vnvkp   0/1     Pending   0          80s   <none>   <none>   <none>           <none>
+04:39:05 deployment.apps/masa-consumer patched (no change)
+04:39:05 deployment.apps/masa-consumer patched (no change)
+04:39:07 deployment.apps/masa-consumer patched (no change)
+04:40:05 deployment.apps/masa-consumer patched (no change)
+04:40:09 deployment.apps/masa-consumer patched (no change)
+04:40:09 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:40:21 deployment.apps/masa-consumer patched (no change)
+04:40:21 deployment.apps/masa-consumer patched (no change)
+04:41:04 deployment.apps/masa-consumer patched (no change)
+04:41:07 deployment.apps/masa-consumer patched (no change)
+04:41:07 deployment.apps/masa-consumer patched
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+04:41:22 deployment.apps/masa-consumer patched (no change)
+04:41:22 deployment.apps/masa-consumer patched (no change)

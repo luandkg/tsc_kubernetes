@@ -1,0 +1,2 @@
+timestamp,experiment,requests,completed,failed,sequence_length,batch_wall_seconds,avg_latency_seconds,p50_latency_seconds,p95_latency_seconds,avg_queue_seconds,avg_execution_seconds
+2026-12-05T03:04:48.753133+00:00,exp2-keda,20,20,0,29903,20.760669933864847,16.03863742351532,16.796071529388428,17.608864068984985,1.4933167219161987,14.54532070159912
