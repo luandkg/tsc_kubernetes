@@ -1,0 +1,610 @@
+CENARIO [T2] deploy|merge|{"spec":{"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxSurge":0,"maxUnavailable":1}},"template":{"spec":{"affinity":null,"topologySpreadConstraints":null}}}} so|merge|{"spec":{"minReplicaCount":2,"maxReplicaCount":2}}
+03:00:22 deployment.apps/masa-consumer patched
+03:00:22 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:00:23 deployment.apps/masa-consumer patched (no change)
+03:00:23 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:00:25 deployment.apps/masa-consumer patched (no change)
+03:00:25 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:00:25 deployment.apps/masa-consumer patched (no change)
+03:00:26 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:00:27 deployment.apps/masa-consumer patched (no change)
+03:00:27 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:00:28 deployment.apps/masa-consumer patched (no change)
+03:00:28 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:00:51 deployment.apps/masa-consumer patched (no change)
+03:00:51 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:00:52 deployment.apps/masa-consumer patched (no change)
+03:00:52 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:00:52 deployment.apps/masa-consumer patched (no change)
+03:00:52 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:00:54 deployment.apps/masa-consumer patched (no change)
+03:00:54 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:00:54 deployment.apps/masa-consumer patched (no change)
+03:00:54 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:01:18 deployment.apps/masa-consumer patched
+03:01:18 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:01:20 deployment.apps/masa-consumer patched (no change)
+03:01:20 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:01:20 deployment.apps/masa-consumer patched (no change)
+03:01:20 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:01:21 deployment.apps/masa-consumer patched (no change)
+03:01:21 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:01:21 deployment.apps/masa-consumer patched (no change)
+03:01:21 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:01:50 deployment.apps/masa-consumer patched (no change)
+03:01:50 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:01:51 deployment.apps/masa-consumer patched (no change)
+03:01:51 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:01:51 deployment.apps/masa-consumer patched (no change)
+03:01:51 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:01:52 deployment.apps/masa-consumer patched (no change)
+03:01:52 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:01:53 deployment.apps/masa-consumer patched (no change)
+03:01:53 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:02:19 deployment.apps/masa-consumer patched
+03:02:19 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:02:21 deployment.apps/masa-consumer patched (no change)
+03:02:21 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:02:21 deployment.apps/masa-consumer patched (no change)
+03:02:21 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:02:22 deployment.apps/masa-consumer patched (no change)
+03:02:22 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:02:22 deployment.apps/masa-consumer patched (no change)
+03:02:22 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:02:47 deployment.apps/masa-consumer patched (no change)
+03:02:47 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:02:49 deployment.apps/masa-consumer patched (no change)
+03:02:49 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:02:49 deployment.apps/masa-consumer patched
+03:02:49 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:02:51 deployment.apps/masa-consumer patched (no change)
+03:02:51 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:02:51 deployment.apps/masa-consumer patched (no change)
+03:02:52 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+CENARIO [T2] deploy|merge|{"spec":{"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxSurge":0,"maxUnavailable":1}},"template":{"spec":{"affinity":{"nodeAffinity":{"requiredDuringSchedulingIgnoredDuringExecution":{"nodeSelectorTerms":[{"matchExpressions":[{"key":"kubernetes.io/hostname","operator":"In","values":["tsc-local-worker"]}]}]}}},"topologySpreadConstraints":null}}}} so|merge|{"spec":{"minReplicaCount":2,"maxReplicaCount":2}}
+03:03:14 deployment.apps/masa-consumer patched
+03:03:14 scaledobject.keda.sh/masa-consumer-keda patched (no change)
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:03:28 deployment.apps/masa-consumer patched
+03:03:28 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:03:29 deployment.apps/masa-consumer patched (no change)
+03:03:29 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:03:29 deployment.apps/masa-consumer patched
+03:03:29 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:03:31 deployment.apps/masa-consumer patched (no change)
+03:03:31 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:03:31 deployment.apps/masa-consumer patched (no change)
+03:03:31 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:03:56 deployment.apps/masa-consumer patched
+03:03:56 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:03:58 deployment.apps/masa-consumer patched (no change)
+03:03:58 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:03:58 deployment.apps/masa-consumer patched
+03:03:58 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:04:00 deployment.apps/masa-consumer patched (no change)
+03:04:00 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:00 deployment.apps/masa-consumer patched (no change)
+03:04:00 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:04:24 deployment.apps/masa-consumer patched (no change)
+03:04:24 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:25 deployment.apps/masa-consumer patched (no change)
+03:04:25 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:25 deployment.apps/masa-consumer patched (no change)
+03:04:25 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:04:26 deployment.apps/masa-consumer patched (no change)
+03:04:26 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:26 deployment.apps/masa-consumer patched (no change)
+03:04:27 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:04:50 deployment.apps/masa-consumer patched
+03:04:50 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:51 deployment.apps/masa-consumer patched (no change)
+03:04:51 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:51 deployment.apps/masa-consumer patched (no change)
+03:04:51 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:04:53 deployment.apps/masa-consumer patched (no change)
+03:04:53 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:04:53 deployment.apps/masa-consumer patched (no change)
+03:04:53 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:05:17 deployment.apps/masa-consumer patched (no change)
+03:05:17 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:05:19 deployment.apps/masa-consumer patched (no change)
+03:05:19 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:05:19 deployment.apps/masa-consumer patched (no change)
+03:05:19 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:05:20 deployment.apps/masa-consumer patched (no change)
+03:05:20 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:05:20 deployment.apps/masa-consumer patched (no change)
+03:05:20 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:05:45 deployment.apps/masa-consumer patched
+03:05:45 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:05:46 deployment.apps/masa-consumer patched (no change)
+03:05:46 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:05:46 deployment.apps/masa-consumer patched (no change)
+03:05:46 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:05:47 deployment.apps/masa-consumer patched (no change)
+03:05:47 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:05:47 deployment.apps/masa-consumer patched (no change)
+03:05:48 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+CENARIO [T2] deploy|merge|{"spec":{"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxSurge":0,"maxUnavailable":1}},"template":{"spec":{"affinity":{"podAffinity":{"requiredDuringSchedulingIgnoredDuringExecution":[{"labelSelector":{"matchLabels":{"app":"masa-producer"}},"namespaces":["tsc-masa"],"topologyKey":"kubernetes.io/hostname"}]}},"topologySpreadConstraints":null}}}} so|merge|{"spec":{"minReplicaCount":2,"maxReplicaCount":2}}
+03:06:12 deployment.apps/masa-consumer patched
+03:06:12 scaledobject.keda.sh/masa-consumer-keda patched (no change)
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:06:16 deployment.apps/masa-consumer patched (no change)
+03:06:16 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:06:19 deployment.apps/masa-consumer patched (no change)
+03:06:19 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:06:19 deployment.apps/masa-consumer patched (no change)
+03:06:19 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:06:21 deployment.apps/masa-consumer patched (no change)
+03:06:21 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:06:21 deployment.apps/masa-consumer patched (no change)
+03:06:21 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:06:45 deployment.apps/masa-consumer patched
+03:06:45 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:06:46 deployment.apps/masa-consumer patched (no change)
+03:06:46 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:06:47 deployment.apps/masa-consumer patched (no change)
+03:06:47 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:06:48 deployment.apps/masa-consumer patched (no change)
+03:06:48 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:06:48 deployment.apps/masa-consumer patched (no change)
+03:06:48 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:07:14 deployment.apps/masa-consumer patched (no change)
+03:07:14 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:07:15 deployment.apps/masa-consumer patched (no change)
+03:07:16 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:07:16 deployment.apps/masa-consumer patched (no change)
+03:07:16 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:07:17 deployment.apps/masa-consumer patched (no change)
+03:07:17 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:07:17 deployment.apps/masa-consumer patched (no change)
+03:07:18 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:07:41 deployment.apps/masa-consumer patched
+03:07:41 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:07:42 deployment.apps/masa-consumer patched (no change)
+03:07:42 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:07:42 deployment.apps/masa-consumer patched (no change)
+03:07:42 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:07:43 deployment.apps/masa-consumer patched (no change)
+03:07:43 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:07:44 deployment.apps/masa-consumer patched (no change)
+03:07:44 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:08:07 deployment.apps/masa-consumer patched (no change)
+03:08:07 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:08:09 deployment.apps/masa-consumer patched (no change)
+03:08:09 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:08:09 deployment.apps/masa-consumer patched (no change)
+03:08:09 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:08:11 deployment.apps/masa-consumer patched (no change)
+03:08:11 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:08:11 deployment.apps/masa-consumer patched (no change)
+03:08:11 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:08:35 deployment.apps/masa-consumer patched (no change)
+03:08:35 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:08:37 deployment.apps/masa-consumer patched (no change)
+03:08:37 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:08:37 deployment.apps/masa-consumer patched (no change)
+03:08:37 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:08:39 deployment.apps/masa-consumer patched (no change)
+03:08:39 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:08:39 deployment.apps/masa-consumer patched (no change)
+03:08:39 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+CENARIO [T2] deploy|merge|{"spec":{"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxSurge":0,"maxUnavailable":1}},"template":{"spec":{"affinity":{"podAntiAffinity":{"requiredDuringSchedulingIgnoredDuringExecution":[{"labelSelector":{"matchLabels":{"app":"masa-consumer"}},"topologyKey":"kubernetes.io/hostname"}]}},"topologySpreadConstraints":null}}}} so|merge|{"spec":{"minReplicaCount":2,"maxReplicaCount":2}}
+03:09:00 deployment.apps/masa-consumer patched
+03:09:00 scaledobject.keda.sh/masa-consumer-keda patched (no change)
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:10:20
+NAME                             READY   STATUS    RESTARTS   AGE    IP            NODE               NOMINATED NODE   READINESS GATES
+masa-consumer-6c8db7456f-75rg7   1/1     Running   0          103s   10.244.2.41   tsc-local-worker   <none>           <none>
+masa-consumer-7d59657586-gs7gz   0/1     Pending   0          80s    <none>        <none>             <none>           <none>
+03:10:22 deployment.apps/masa-consumer patched
+03:10:22 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:10:23 deployment.apps/masa-consumer patched (no change)
+03:10:23 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:10:23 deployment.apps/masa-consumer patched
+03:10:23 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:10:25 deployment.apps/masa-consumer patched (no change)
+03:10:25 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:10:25 deployment.apps/masa-consumer patched (no change)
+03:10:25 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:11:45
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE               NOMINATED NODE   READINESS GATES
+masa-consumer-7d59657586-cxz6l   1/1     Running   0          82s   10.244.2.43   tsc-local-worker   <none>           <none>
+masa-consumer-7d59657586-nv5nz   0/1     Pending   0          80s   <none>        <none>             <none>           <none>
+03:12:10 deployment.apps/masa-consumer patched (no change)
+03:12:10 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:12:11 deployment.apps/masa-consumer patched (no change)
+03:12:11 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:12:12 deployment.apps/masa-consumer patched
+03:12:12 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:12:13 deployment.apps/masa-consumer patched (no change)
+03:12:13 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:12:13 deployment.apps/masa-consumer patched (no change)
+03:12:13 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:13:33
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE               NOMINATED NODE   READINESS GATES
+masa-consumer-7d59657586-fshkh   1/1     Running   0          81s   10.244.2.44   tsc-local-worker   <none>           <none>
+masa-consumer-7d59657586-hsmn4   0/1     Pending   0          80s   <none>        <none>             <none>           <none>
+03:14:04 deployment.apps/masa-consumer patched (no change)
+03:14:04 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:14:06 deployment.apps/masa-consumer patched (no change)
+03:14:06 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:14:07 deployment.apps/masa-consumer patched
+03:14:07 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:14:08 deployment.apps/masa-consumer patched (no change)
+03:14:09 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:14:09 deployment.apps/masa-consumer patched (no change)
+03:14:09 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:15:29
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE               NOMINATED NODE   READINESS GATES
+masa-consumer-7d59657586-bbcj9   1/1     Running   0          82s   10.244.2.45   tsc-local-worker   <none>           <none>
+masa-consumer-7d59657586-tj24w   0/1     Pending   0          80s   <none>        <none>             <none>           <none>
+03:15:54 deployment.apps/masa-consumer patched (no change)
+03:15:54 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:15:55 deployment.apps/masa-consumer patched (no change)
+03:15:55 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:15:55 deployment.apps/masa-consumer patched (no change)
+03:15:55 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:15:57 deployment.apps/masa-consumer patched (no change)
+03:15:57 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:15:57 deployment.apps/masa-consumer patched (no change)
+03:15:58 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
+03:16:24 deployment.apps/masa-consumer patched
+03:16:24 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:16:25 deployment.apps/masa-consumer patched (no change)
+03:16:25 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:16:25 deployment.apps/masa-consumer patched (no change)
+03:16:25 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:16:26 deployment.apps/masa-consumer patched (no change)
+03:16:26 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:16:27 deployment.apps/masa-consumer patched (no change)
+03:16:27 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:17:47
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE               NOMINATED NODE   READINESS GATES
+masa-consumer-7d59657586-nsbkl   0/1     Pending   0          80s   <none>        <none>             <none>           <none>
+masa-consumer-7d59657586-skkfd   1/1     Running   0          82s   10.244.2.47   tsc-local-worker   <none>           <none>
+03:18:12 deployment.apps/masa-consumer patched (no change)
+03:18:12 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:18:13 deployment.apps/masa-consumer patched (no change)
+03:18:13 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:18:13 deployment.apps/masa-consumer patched
+03:18:13 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:18:15 deployment.apps/masa-consumer patched (no change)
+03:18:15 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:18:15 deployment.apps/masa-consumer patched (no change)
+03:18:15 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+error: timed out waiting for the condition
+ROLLOUT_INCOMPLETO 03:19:35
+NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE               NOMINATED NODE   READINESS GATES
+masa-consumer-7d59657586-24xz9   1/1     Running   0          82s   10.244.2.48   tsc-local-worker   <none>           <none>
+masa-consumer-7d59657586-8xpqh   0/1     Pending   0          80s   <none>        <none>             <none>           <none>
+CENARIO [T2] deploy|merge|{"spec":{"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxSurge":0,"maxUnavailable":1}},"template":{"spec":{"affinity":null,"topologySpreadConstraints":[{"maxSkew":1,"topologyKey":"kubernetes.io/hostname","whenUnsatisfiable":"DoNotSchedule","labelSelector":{"matchLabels":{"app":"masa-consumer"}}}]}}}} so|merge|{"spec":{"minReplicaCount":2,"maxReplicaCount":2}}
+03:19:59 deployment.apps/masa-consumer patched
+03:19:59 scaledobject.keda.sh/masa-consumer-keda patched (no change)
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:20:06 deployment.apps/masa-consumer patched
+03:20:06 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:20:08 deployment.apps/masa-consumer patched (no change)
+03:20:08 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:20:08 deployment.apps/masa-consumer patched
+03:20:08 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:20:10 deployment.apps/masa-consumer patched (no change)
+03:20:10 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:20:10 deployment.apps/masa-consumer patched (no change)
+03:20:10 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:20:38 deployment.apps/masa-consumer patched (no change)
+03:20:38 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:20:39 deployment.apps/masa-consumer patched (no change)
+03:20:39 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:20:39 deployment.apps/masa-consumer patched (no change)
+03:20:39 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:20:41 deployment.apps/masa-consumer patched (no change)
+03:20:41 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:20:41 deployment.apps/masa-consumer patched (no change)
+03:20:41 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:21:06 deployment.apps/masa-consumer patched (no change)
+03:21:06 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:21:07 deployment.apps/masa-consumer patched (no change)
+03:21:07 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:21:07 deployment.apps/masa-consumer patched (no change)
+03:21:07 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:21:08 deployment.apps/masa-consumer patched (no change)
+03:21:08 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:21:09 deployment.apps/masa-consumer patched (no change)
+03:21:09 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment spec update to be observed...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:21:30 deployment.apps/masa-consumer patched
+03:21:30 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:21:32 deployment.apps/masa-consumer patched (no change)
+03:21:32 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:21:32 deployment.apps/masa-consumer patched
+03:21:32 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:21:34 deployment.apps/masa-consumer patched (no change)
+03:21:34 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:21:34 deployment.apps/masa-consumer patched (no change)
+03:21:34 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:21:59 deployment.apps/masa-consumer patched
+03:21:59 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:22:00 deployment.apps/masa-consumer patched (no change)
+03:22:00 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:22:01 deployment.apps/masa-consumer patched (no change)
+03:22:01 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:22:02 deployment.apps/masa-consumer patched (no change)
+03:22:02 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:22:02 deployment.apps/masa-consumer patched (no change)
+03:22:02 scaledobject.keda.sh/masa-consumer-keda patched
+Waiting for deployment "masa-consumer" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "masa-consumer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:22:30 deployment.apps/masa-consumer patched (no change)
+03:22:30 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:22:32 deployment.apps/masa-consumer patched (no change)
+03:22:32 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:22:33 deployment.apps/masa-consumer patched (no change)
+03:22:33 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+Waiting for deployment "masa-consumer" rollout to finish: 0 of 1 updated replicas are available...
+deployment "masa-consumer" successfully rolled out
+03:22:35 deployment.apps/masa-consumer patched (no change)
+03:22:35 Error from server (NotFound): scaledobjects.keda.sh "masa-consumer-keda" not found
+deployment "masa-consumer" successfully rolled out
+03:22:35 deployment.apps/masa-consumer patched (no change)
+03:22:35 scaledobject.keda.sh/masa-consumer-keda patched
+deployment "masa-consumer" successfully rolled out
