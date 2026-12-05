@@ -1,0 +1,865 @@
+{
+  "consumer_config": {
+    "apiVersion": "v1",
+    "data": {
+      "DB_PATH": "/data/masa_jobs.db",
+      "MASA_TIMEOUT_SECONDS": "7200",
+      "OMP_NUM_THREADS": "1",
+      "POLL_INTERVAL_SECONDS": "1.5",
+      "RESULTS_ROOT": "/data/results",
+      "SEQUENCE_ROOT": "/data/sequences",
+      "WORKER_COUNT": "10",
+      "WORK_ROOT": "/data/work.tmp"
+    },
+    "kind": "ConfigMap",
+    "metadata": {
+      "annotations": {
+        "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"data\":{\"DB_PATH\":\"/data/masa_jobs.db\",\"MASA_TIMEOUT_SECONDS\":\"7200\",\"OMP_NUM_THREADS\":\"1\",\"POLL_INTERVAL_SECONDS\":\"1.5\",\"RESULTS_ROOT\":\"/data/results\",\"SEQUENCE_ROOT\":\"/data/sequences\",\"WORKER_COUNT\":\"10\",\"WORK_ROOT\":\"/data/work.tmp\"},\"kind\":\"ConfigMap\",\"metadata\":{\"annotations\":{},\"name\":\"masa-config\",\"namespace\":\"lab\"}}\n"
+      },
+      "creationTimestamp": "2026-12-05T03:32:58Z",
+      "name": "masa-config",
+      "namespace": "lab",
+      "resourceVersion": "1472",
+      "uid": "6d045494-6dd1-4881-8760-b28f3def0288"
+    }
+  },
+  "producer_config": {
+    "apiVersion": "v1",
+    "data": {
+      "DB_PATH": "/data/masa_jobs.db",
+      "DEFAULT_EXPERIMENT": "exp1-kse",
+      "SEQUENCE_ROOT": "/data/sequences"
+    },
+    "kind": "ConfigMap",
+    "metadata": {
+      "annotations": {
+        "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"data\":{\"DB_PATH\":\"/data/masa_jobs.db\",\"DEFAULT_EXPERIMENT\":\"exp1-kse\",\"SEQUENCE_ROOT\":\"/data/sequences\"},\"kind\":\"ConfigMap\",\"metadata\":{\"annotations\":{},\"name\":\"masa-config\",\"namespace\":\"tsc-masa\"}}\n"
+      },
+      "creationTimestamp": "2026-12-05T03:32:58Z",
+      "name": "masa-config",
+      "namespace": "tsc-masa",
+      "resourceVersion": "1469",
+      "uid": "01b5164f-204a-4862-9c3b-93b07e627fa4"
+    }
+  },
+  "nodes": [
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "kubeadm.alpha.kubernetes.io/cri-socket": "unix:///run/containerd/containerd.sock",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-12-05T03:24:53Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "tsc-local-control-plane",
+          "kubernetes.io/os": "linux",
+          "node-role.kubernetes.io/control-plane": "",
+          "node.kubernetes.io/exclude-from-external-load-balancers": ""
+        },
+        "name": "tsc-local-control-plane",
+        "resourceVersion": "7561",
+        "uid": "875aacc0-4b04-4dc7-9a32-69c8b926cd2d"
+      },
+      "spec": {
+        "podCIDR": "10.244.0.0/24",
+        "podCIDRs": [
+          "10.244.0.0/24"
+        ],
+        "providerID": "kind://docker/tsc-local/tsc-local-control-plane",
+        "taints": [
+          {
+            "effect": "NoSchedule",
+            "key": "node-role.kubernetes.io/control-plane"
+          }
+        ]
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "172.18.0.2",
+            "type": "InternalIP"
+          },
+          {
+            "address": "tsc-local-control-plane",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "13",
+          "ephemeral-storage": "247124152Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "7598476Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "13",
+          "ephemeral-storage": "247124152Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "7598476Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:21Z",
+            "lastTransitionTime": "2026-12-05T03:24:53Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:21Z",
+            "lastTransitionTime": "2026-12-05T03:24:53Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:21Z",
+            "lastTransitionTime": "2026-12-05T03:24:53Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:21Z",
+            "lastTransitionTime": "2026-12-05T03:25:17Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/library/01_projeto-masa-consumer:latest"
+            ],
+            "sizeBytes": 488205584
+          },
+          {
+            "names": [
+              "docker.io/prom/prometheus:v2.55.1"
+            ],
+            "sizeBytes": 291254909
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda:2.17.2"
+            ],
+            "sizeBytes": 206644929
+          },
+          {
+            "names": [
+              "docker.io/library/01_projeto-masa-producer:latest"
+            ],
+            "sizeBytes": 147920470
+          },
+          {
+            "names": [
+              "docker.io/tsc/metrics-server:v0.7.2"
+            ],
+            "sizeBytes": 145808951
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda-metrics-apiserver:2.17.2"
+            ],
+            "sizeBytes": 145191137
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-apiserver-amd64:v1.32.2",
+              "registry.k8s.io/kube-apiserver:v1.32.2"
+            ],
+            "sizeBytes": 98050545
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy-amd64:v1.32.2",
+              "registry.k8s.io/kube-proxy:v1.32.2"
+            ],
+            "sizeBytes": 95269065
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-controller-manager-amd64:v1.32.2",
+              "registry.k8s.io/kube-controller-manager:v1.32.2"
+            ],
+            "sizeBytes": 90788183
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-scheduler-amd64:v1.32.2",
+              "registry.k8s.io/kube-scheduler:v1.32.2"
+            ],
+            "sizeBytes": 70648151
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda-admission-webhooks:2.17.2"
+            ],
+            "sizeBytes": 63602927
+          },
+          {
+            "names": [
+              "registry.k8s.io/etcd:3.5.16-0"
+            ],
+            "sizeBytes": 57680541
+          },
+          {
+            "names": [
+              "docker.io/kindest/kindnetd:v20250214-acbabc1a"
+            ],
+            "sizeBytes": 38996835
+          },
+          {
+            "names": [
+              "docker.io/kindest/local-path-provisioner:v20250214-acbabc1a"
+            ],
+            "sizeBytes": 22540870
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns:v1.11.3"
+            ],
+            "sizeBytes": 18562039
+          },
+          {
+            "names": [
+              "docker.io/kindest/local-path-helper:v20241212-8ac705d0"
+            ],
+            "sizeBytes": 3084671
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause:3.10"
+            ],
+            "sizeBytes": 320368
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "76686118-d5bb-4b76-9399-6f27e6e98b90",
+          "containerRuntimeVersion": "containerd://2.0.2",
+          "kernelVersion": "7.0.0-34-generic",
+          "kubeProxyVersion": "v1.32.2",
+          "kubeletVersion": "v1.32.2",
+          "machineID": "da7875637b48420f8e7e2cb66c925c77",
+          "operatingSystem": "linux",
+          "osImage": "Debian GNU/Linux 12 (bookworm)",
+          "systemUUID": "ea1894a3-0934-41a0-82b6-d5163d4540ab"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "test-handler"
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "kubeadm.alpha.kubernetes.io/cri-socket": "unix:///run/containerd/containerd.sock",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-12-05T03:25:05Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "tsc-local-worker",
+          "kubernetes.io/os": "linux"
+        },
+        "name": "tsc-local-worker",
+        "resourceVersion": "6627",
+        "uid": "97e80403-8652-4635-8d66-1e502beda576"
+      },
+      "spec": {
+        "podCIDR": "10.244.1.0/24",
+        "podCIDRs": [
+          "10.244.1.0/24"
+        ],
+        "providerID": "kind://docker/tsc-local/tsc-local-worker"
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "172.18.0.3",
+            "type": "InternalIP"
+          },
+          {
+            "address": "tsc-local-worker",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "13",
+          "ephemeral-storage": "247124152Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "7598476Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "13",
+          "ephemeral-storage": "247124152Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "7598476Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-12-05T04:02:17Z",
+            "lastTransitionTime": "2026-12-05T03:25:05Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:02:17Z",
+            "lastTransitionTime": "2026-12-05T03:25:05Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:02:17Z",
+            "lastTransitionTime": "2026-12-05T03:25:05Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:02:17Z",
+            "lastTransitionTime": "2026-12-05T03:25:30Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/library/01_projeto-masa-consumer:latest"
+            ],
+            "sizeBytes": 488205584
+          },
+          {
+            "names": [
+              "docker.io/prom/prometheus:v2.55.1"
+            ],
+            "sizeBytes": 291254909
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda@sha256:72dc058e478d7743a20f6f2f3af76a67d80b6f748a656a32d42a0ce560cc75c7",
+              "ghcr.io/kedacore/keda:2.17.2"
+            ],
+            "sizeBytes": 206644929
+          },
+          {
+            "names": [
+              "docker.io/library/01_projeto-masa-producer:latest"
+            ],
+            "sizeBytes": 147920470
+          },
+          {
+            "names": [
+              "docker.io/tsc/metrics-server:v0.7.2"
+            ],
+            "sizeBytes": 145808951
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda-metrics-apiserver@sha256:f312f50ddc578ef1629c5a69adeb8672b44c9914383d1eea940245d3f5d18a85",
+              "ghcr.io/kedacore/keda-metrics-apiserver:2.17.2"
+            ],
+            "sizeBytes": 145191137
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-apiserver-amd64:v1.32.2",
+              "registry.k8s.io/kube-apiserver:v1.32.2"
+            ],
+            "sizeBytes": 98050545
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy-amd64:v1.32.2",
+              "registry.k8s.io/kube-proxy:v1.32.2"
+            ],
+            "sizeBytes": 95269065
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-controller-manager-amd64:v1.32.2",
+              "registry.k8s.io/kube-controller-manager:v1.32.2"
+            ],
+            "sizeBytes": 90788183
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-scheduler-amd64:v1.32.2",
+              "registry.k8s.io/kube-scheduler:v1.32.2"
+            ],
+            "sizeBytes": 70648151
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda-admission-webhooks@sha256:c8227c6edb4d9926f7ed366bc8f383e9e461c6dd58d708e97539ad9393caffa8",
+              "ghcr.io/kedacore/keda-admission-webhooks:2.17.2"
+            ],
+            "sizeBytes": 63602927
+          },
+          {
+            "names": [
+              "registry.k8s.io/etcd:3.5.16-0"
+            ],
+            "sizeBytes": 57680541
+          },
+          {
+            "names": [
+              "docker.io/kindest/kindnetd:v20250214-acbabc1a"
+            ],
+            "sizeBytes": 38996835
+          },
+          {
+            "names": [
+              "docker.io/kindest/local-path-provisioner:v20250214-acbabc1a"
+            ],
+            "sizeBytes": 22540870
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns:v1.11.3"
+            ],
+            "sizeBytes": 18562039
+          },
+          {
+            "names": [
+              "docker.io/kindest/local-path-helper:v20241212-8ac705d0"
+            ],
+            "sizeBytes": 3084671
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause:3.10"
+            ],
+            "sizeBytes": 320368
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "76686118-d5bb-4b76-9399-6f27e6e98b90",
+          "containerRuntimeVersion": "containerd://2.0.2",
+          "kernelVersion": "7.0.0-34-generic",
+          "kubeProxyVersion": "v1.32.2",
+          "kubeletVersion": "v1.32.2",
+          "machineID": "37e17bab13aa49e9acc0b2d43c15d32e",
+          "operatingSystem": "linux",
+          "osImage": "Debian GNU/Linux 12 (bookworm)",
+          "systemUUID": "f040a0f9-7812-471c-8346-0cbce9f23c2a"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "test-handler"
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "kubeadm.alpha.kubernetes.io/cri-socket": "unix:///run/containerd/containerd.sock",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-12-05T03:25:06Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "tsc-local-worker2",
+          "kubernetes.io/os": "linux"
+        },
+        "name": "tsc-local-worker2",
+        "resourceVersion": "7540",
+        "uid": "a5daa8af-dfd2-47b8-8a7c-f65ac6d08b85"
+      },
+      "spec": {
+        "podCIDR": "10.244.3.0/24",
+        "podCIDRs": [
+          "10.244.3.0/24"
+        ],
+        "providerID": "kind://docker/tsc-local/tsc-local-worker2"
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "172.18.0.4",
+            "type": "InternalIP"
+          },
+          {
+            "address": "tsc-local-worker2",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "13",
+          "ephemeral-storage": "247124152Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "7598476Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "13",
+          "ephemeral-storage": "247124152Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "7598476Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:12Z",
+            "lastTransitionTime": "2026-12-05T03:25:06Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:12Z",
+            "lastTransitionTime": "2026-12-05T03:25:06Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:12Z",
+            "lastTransitionTime": "2026-12-05T03:25:06Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-12-05T04:06:12Z",
+            "lastTransitionTime": "2026-12-05T03:25:30Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/library/01_projeto-masa-consumer:latest"
+            ],
+            "sizeBytes": 488205584
+          },
+          {
+            "names": [
+              "docker.io/prom/prometheus:v2.55.1"
+            ],
+            "sizeBytes": 291254909
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda:2.17.2"
+            ],
+            "sizeBytes": 206644929
+          },
+          {
+            "names": [
+              "docker.io/library/01_projeto-masa-producer:latest"
+            ],
+            "sizeBytes": 147920470
+          },
+          {
+            "names": [
+              "docker.io/tsc/metrics-server:v0.7.2"
+            ],
+            "sizeBytes": 145808951
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda-metrics-apiserver:2.17.2"
+            ],
+            "sizeBytes": 145191137
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-apiserver-amd64:v1.32.2",
+              "registry.k8s.io/kube-apiserver:v1.32.2"
+            ],
+            "sizeBytes": 98050545
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy-amd64:v1.32.2",
+              "registry.k8s.io/kube-proxy:v1.32.2"
+            ],
+            "sizeBytes": 95269065
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-controller-manager-amd64:v1.32.2",
+              "registry.k8s.io/kube-controller-manager:v1.32.2"
+            ],
+            "sizeBytes": 90788183
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-scheduler-amd64:v1.32.2",
+              "registry.k8s.io/kube-scheduler:v1.32.2"
+            ],
+            "sizeBytes": 70648151
+          },
+          {
+            "names": [
+              "ghcr.io/kedacore/keda-admission-webhooks:2.17.2"
+            ],
+            "sizeBytes": 63602927
+          },
+          {
+            "names": [
+              "registry.k8s.io/etcd:3.5.16-0"
+            ],
+            "sizeBytes": 57680541
+          },
+          {
+            "names": [
+              "docker.io/kindest/kindnetd:v20250214-acbabc1a"
+            ],
+            "sizeBytes": 38996835
+          },
+          {
+            "names": [
+              "docker.io/kindest/local-path-provisioner:v20250214-acbabc1a"
+            ],
+            "sizeBytes": 22540870
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns:v1.11.3"
+            ],
+            "sizeBytes": 18562039
+          },
+          {
+            "names": [
+              "docker.io/kindest/local-path-helper:v20241212-8ac705d0"
+            ],
+            "sizeBytes": 3084671
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause:3.10"
+            ],
+            "sizeBytes": 320368
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "76686118-d5bb-4b76-9399-6f27e6e98b90",
+          "containerRuntimeVersion": "containerd://2.0.2",
+          "kernelVersion": "7.0.0-34-generic",
+          "kubeProxyVersion": "v1.32.2",
+          "kubeletVersion": "v1.32.2",
+          "machineID": "191f44690450440786830c330f819551",
+          "operatingSystem": "linux",
+          "osImage": "Debian GNU/Linux 12 (bookworm)",
+          "systemUUID": "9b08826c-d107-45bc-8348-aec15fb1cc5f"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "test-handler"
+          }
+        ]
+      }
+    }
+  ],
+  "scaledobject": {
+    "apiVersion": "keda.sh/v1alpha1",
+    "kind": "ScaledObject",
+    "metadata": {
+      "annotations": {
+        "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"keda.sh/v1alpha1\",\"kind\":\"ScaledObject\",\"metadata\":{\"annotations\":{},\"name\":\"masa-consumer-keda\",\"namespace\":\"lab\"},\"spec\":{\"cooldownPeriod\":300,\"maxReplicaCount\":5,\"minReplicaCount\":1,\"pollingInterval\":30,\"scaleTargetRef\":{\"name\":\"masa-consumer\"},\"triggers\":[{\"metadata\":{\"value\":\"65\"},\"metricType\":\"Utilization\",\"type\":\"cpu\"},{\"metadata\":{\"ignoreNullValues\":\"false\",\"query\":\"max(masa_comparisons_outstanding)\",\"serverAddress\":\"http://prometheus.monitoring.svc:9090\",\"threshold\":\"10\"},\"metricType\":\"AverageValue\",\"type\":\"prometheus\"}]}}\n"
+      },
+      "creationTimestamp": "2026-12-05T04:06:45Z",
+      "finalizers": [
+        "finalizer.keda.sh"
+      ],
+      "generation": 1,
+      "labels": {
+        "scaledobject.keda.sh/name": "masa-consumer-keda"
+      },
+      "name": "masa-consumer-keda",
+      "namespace": "lab",
+      "resourceVersion": "7680",
+      "uid": "8893e126-4c9d-45a4-9859-533c568876ef"
+    },
+    "spec": {
+      "cooldownPeriod": 300,
+      "maxReplicaCount": 5,
+      "minReplicaCount": 1,
+      "pollingInterval": 30,
+      "scaleTargetRef": {
+        "name": "masa-consumer"
+      },
+      "triggers": [
+        {
+          "metadata": {
+            "value": "65"
+          },
+          "metricType": "Utilization",
+          "type": "cpu"
+        },
+        {
+          "metadata": {
+            "ignoreNullValues": "false",
+            "query": "max(masa_comparisons_outstanding)",
+            "serverAddress": "http://prometheus.monitoring.svc:9090",
+            "threshold": "10"
+          },
+          "metricType": "AverageValue",
+          "type": "prometheus"
+        }
+      ]
+    },
+    "status": {
+      "authenticationsTypes": "",
+      "conditions": [
+        {
+          "message": "ScaledObject is defined correctly and is ready for scaling",
+          "reason": "ScaledObjectReady",
+          "status": "True",
+          "type": "Ready"
+        },
+        {
+          "status": "Unknown",
+          "type": "Active"
+        },
+        {
+          "message": "No fallbacks are active on this scaled object",
+          "reason": "NoFallbackFound",
+          "status": "False",
+          "type": "Fallback"
+        },
+        {
+          "status": "Unknown",
+          "type": "Paused"
+        }
+      ],
+      "externalMetricNames": [
+        "s1-prometheus"
+      ],
+      "hpaName": "keda-hpa-masa-consumer-keda",
+      "originalReplicaCount": 1,
+      "resourceMetricNames": [
+        "cpu"
+      ],
+      "scaleTargetGVKR": {
+        "group": "apps",
+        "kind": "Deployment",
+        "resource": "deployments",
+        "version": "v1"
+      },
+      "scaleTargetKind": "apps/v1.Deployment",
+      "triggersTypes": "cpu,prometheus"
+    }
+  }
+}
